@@ -1,0 +1,22 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# private docs (brief, notes, bug diary, interview prep)
+docs/private/
+
+# python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# node
+node_modules/
+dist/
+
+# editor / os
+.vscode/
+.DS_Store
+Thumbs.db
